@@ -1,5 +1,6 @@
 local arch = ({
 	aarch64='arm64',
+	arm='arm',
 	x86_64='x86',
 	riscv64='riscv',
 })[config.target.platform:match('[^-]*')]

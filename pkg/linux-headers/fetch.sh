@@ -19,6 +19,7 @@ sh "$basedir/scripts/extract.sh" "$distdir/$archive" -s ',^[^/]*,src,' \
 	'linux-*/Makefile' \
 	'linux-*/arch/*/include/uapi/' \
 	'linux-*/arch/*/entry/syscalls/' \
+	'linux-*/arch/*/tools/syscall.tbl' \
 	'linux-*/include/uapi/' \
 	'linux-*/scripts/syscall.tbl' \
 	'linux-*/scripts/unifdef.c'
