@@ -15,7 +15,7 @@
 #define HAVE_ACCEPT4 1
 /* #undef HAVE_ASM_CACHECTL_H */
 /* #undef HAVE_ASM_GUARDED_STORAGE_H */
-/* #undef HAVE_ASM_SIGCONTEXT_H */
+#define HAVE_ASM_SIGCONTEXT_H 1
 /* #undef HAVE_ASM_SYSMIPS_H */
 /* #undef HAVE_BE64TOH */
 /* #undef HAVE_BLUETOOTH_BLUETOOTH_H */
@@ -506,12 +506,16 @@
 /* #undef S390X */
 /* #undef SH */
 /* #undef SH64 */
-#define SIZEOF_KERNEL_LONG_T 8
-#define SIZEOF_LONG 8
+#define SIZEOF_KERNEL_LONG_T SIZEOF_LONG
+/* probe SIZEOF_LONG */
 #define SIZEOF_LONG_LONG 8
 #define SIZEOF_OFF_T 8
 #define SIZEOF_STRUCT_I64_I32 16
+#ifdef __arm__
+#define SIZEOF_STRUCT_MSQID64_DS 88
+#else
 #define SIZEOF_STRUCT_MSQID64_DS 120
+#endif
 #define SLM_MANPAGE_DATE "2025-07-02"
 /* #undef SPARC */
 /* #undef SPARC64 */

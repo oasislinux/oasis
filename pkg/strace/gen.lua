@@ -3,6 +3,10 @@ local targets = {
 		cflags={'-D AARCH64=1'},
 		ioctls=1,
 	},
+	arm={
+		cflags={'-D ARM=1'},
+		ioctls=0,
+	},
 	riscv64={
 		cflags={'-D RISCV64=1'},
 		ioctls=0,
@@ -30,6 +34,7 @@ cflags(targ.cflags)
 
 build('cat', '$outdir/config.h', {
 	'$builddir/probe/HAVE___BUILTIN_POPCOUNT',
+	'$builddir/probe/SIZEOF_LONG',
 	'$dir/config.h',
 })
 
