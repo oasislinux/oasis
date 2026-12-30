@@ -80,6 +80,7 @@
 #define HAVE_ARC4RANDOM_BUF 1
 /* #undef HAVE_ARC4RANDOM_STIR */
 #define HAVE_ARC4RANDOM_UNIFORM 1
+#define HAVE_ARPA_NAMESER_COMPAT_H 1
 #define HAVE_ASPRINTF 1
 /* #undef HAVE_ATTRIBUTE__BOUNDED__ */
 #define HAVE_ATTRIBUTE__NONNULL__ 1
@@ -179,6 +180,7 @@
 #define HAVE_FCNTL_H 1
 #define HAVE_FD_MASK 1
 #define HAVE_FEATURES_H 1
+#define HAVE_FGETLN 1
 #define HAVE_FIDO_ASSERT_SET_CLIENTDATA 1
 #define HAVE_FIDO_CRED_PROT 1
 #define HAVE_FIDO_CRED_SET_CLIENTDATA 1
@@ -209,6 +211,7 @@
 /* #undef HAVE_GETEXECPATH */
 #define HAVE_GETGROUPLIST 1
 /* #undef HAVE_GETGRSET */
+#define HAVE_GETIFADDRS 1
 /* #undef HAVE_GETLASTLOGXBYNAME */
 #define HAVE_GETLINE 1
 /* #undef HAVE_GETLUID */
@@ -265,6 +268,7 @@
 #define HAVE_IN_ADDR_T 1
 #define HAVE_IN_PORT_T 1
 #define HAVE_ISBLANK 1
+#define HAVE_ISSETUGID 1
 #define HAVE_KILLPG 1
 /* #undef HAVE_KRB5_CC_NEW_UNIQUE */
 /* #undef HAVE_KRB5_FREE_ERROR_MESSAGE */
@@ -288,6 +292,7 @@
 #define HAVE_LINUX_AUDIT_H 1
 #define HAVE_LINUX_FILTER_H 1
 #define HAVE_LINUX_IF_TUN_H 1
+#define HAVE_LINUX_MAGIC_H 1
 #define HAVE_LINUX_SECCOMP_H 1
 #define HAVE_LLABS 1
 #define HAVE_LOCALE_H 1
@@ -317,6 +322,7 @@
 /* #undef HAVE_NETGROUP_H */
 /* #undef HAVE_NET_IF_TUN_H */
 #define HAVE_NET_ROUTE_H 1
+/* #undef HAVE_NET_TUN_IF_TUN_H */
 /* #undef HAVE_NEXT */
 #define HAVE_NFDS_T 1
 /* #undef HAVE_NGETADDRINFO */
@@ -445,8 +451,12 @@
 #define HAVE_STRUCT_PASSWD_PW_GECOS 1
 #define HAVE_STRUCT_POLLFD_FD 1
 #define HAVE_STRUCT_SOCKADDR_IN6 1
+/* #undef HAVE_STRUCT_SOCKADDR_IN6_SIN6_LEN */
 #define HAVE_STRUCT_SOCKADDR_IN6_SIN6_SCOPE_ID 1
+/* #undef HAVE_STRUCT_SOCKADDR_IN_SIN_LEN */
+/* #undef HAVE_STRUCT_SOCKADDR_SA_LEN */
 #define HAVE_STRUCT_SOCKADDR_STORAGE 1
+/* #undef HAVE_STRUCT_SOCKADDR_STORAGE_SS_LEN */
 #define HAVE_STRUCT_STATFS_F_FILES 1
 #define HAVE_STRUCT_STATFS_F_FLAGS 1
 #define HAVE_STRUCT_STAT_ST_BLKSIZE 1
@@ -559,6 +569,7 @@
 /* #undef LASTLOG_WRITE_PUTUTXLINE */
 #define LINK_OPNOTSUPP_ERRNO EPERM
 /* #undef LINUX_MEMLOCK_ONFAULT */
+#define LINUX_NO_PROCFS 1
 #define LINUX_OOM_ADJUST 1
 /* #undef LLONG_MAX */
 /* #undef LLONG_MIN */
@@ -610,6 +621,7 @@
 /* #undef SSHD_ACQUIRES_CTTY */
 /* #undef SSHD_PAM_SERVICE */
 /* #undef SSH_AUDIT_EVENTS */
+#define SSH_INACT_STYLE_DAYS_AFTER_EXPIRY 1
 /* #undef SSH_IOBUFSZ */
 #define SSH_PRIVSEP_USER "sshd"
 #define SSH_TUN_COMPAT_AF 1
@@ -640,11 +652,13 @@
 #define VARIABLE_LENGTH_ARRAYS 1
 /* #undef WITH_ABBREV_NO_TTY */
 /* #undef WITH_AIXAUTHENTICATE */
+/* #undef WITH_ASR */
 #define WITH_BEARSSL 1
 /* #undef WITH_IRIX_ARRAY */
 /* #undef WITH_IRIX_AUDIT */
 /* #undef WITH_IRIX_JOBS */
 /* #undef WITH_IRIX_PROJECT */
+/* #undef WITH_LIBASR */
 /* #undef WITH_SELINUX */
 #define WITH_ZLIB 1
 #if defined AC_APPLE_UNIVERSAL_BUILD
@@ -659,6 +673,8 @@
 /* #undef XAUTH_PATH */
 /* #undef _FILE_OFFSET_BITS */
 /* #undef _LARGE_FILES */
+/* #undef _TIME_BITS */
+/* #undef __MINGW_USE_VC2005_COMPAT */
 /* #undef __res_state */
 /* #undef calloc */
 #ifndef __cplusplus
