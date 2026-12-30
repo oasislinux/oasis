@@ -51,6 +51,7 @@ lib('libfido2.a', [[
 		eddsa.c
 		err.c
 		es256.c
+		es384.c
 		hid.c
 		info.c
 		io.c
@@ -63,9 +64,11 @@ lib('libfido2.a', [[
 		rs1.c
 		rs256.c
 		time.c
+		touch.c
 		tpm.c
 		types.c
 		u2f.c
+		util.c
 
 		hid_linux.c
 		hid_unix.c

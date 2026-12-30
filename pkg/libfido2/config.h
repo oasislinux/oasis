@@ -1,10 +1,11 @@
 #define _FIDO_MAJOR 1
-#define _FIDO_MINOR 9
+#define _FIDO_MINOR 17
 #define _FIDO_PATCH 0
 #ifdef HAVE__THREAD_LOCAL
 # define TLS _Thread_local
 #endif
 /* #undef HAVE_ARC4RANDOM_BUF */
+#define HAVE_ASPRINTF
 #define HAVE_CLOCK_GETTIME
 #define HAVE_DEV_URANDOM
 #define HAVE_ENDIAN_H
